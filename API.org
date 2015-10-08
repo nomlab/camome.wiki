@@ -1,0 +1,101 @@
+#+TITLE: Camome API
+#+AUTHOR: Takuya Okada
+#+DATE: [2015-10-08]
+
+* Camome API
+** Mission
+   Mission has the following properties.
+   + name: (string, not required)
+   + description: (string, not required)
+   + deadline: (string, not required)
+   + keyword: (string, not required)
+   + state_id: (integer, not required)
+   + parent_id: parent Mission ID (string, not required)
+   + created_at: (datetime, not required)
+   + updated_at: (datetime, not required)
+   + lft: parameter for [[https://github.com/collectiveidea/awesome_nested_set][awesome_nested_set]] (integer, not required)
+   + rgt: parameter for [[https://github.com/collectiveidea/awesome_nested_set][awesome_nested_set]] (integer, not required)
+   + depth: parameter for [[https://github.com/collectiveidea/awesome_nested_set][awesome_nested_set]] (integer, not required)
+*** Create a Mission
+**** Unorganized Mission
+     =POST app_root/missions/inbox/missions=
+
+     Example Request
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+
+     Successful response
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+**** Root Mission
+     =POST app_root/missions=
+
+     Example Request
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+
+     Successful response
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+**** Child Mission
+     =POST app_root/missions/:parent_id/missions=
+
+     Example Request
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+
+     Successful response
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+** Clam
+   Clam has the following properties.
+   + uid: (string, not required)
+   + date: (datetime, not required)
+   + summary: (string, not required)
+   + options: (text as hash, not required)
+   + content_type: (string, not required)
+   + fixed: (boolean, not required)
+   + mission_id: (integer, not required)
+   + created_at: (datetime, not required)
+   + updated_at: (datetime, not required)
+*** Create a Cleam
+**** Unorganized Clam
+     =POST app_root/missions/inbox/clams=
+
+     Example Request
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+
+     Successful response
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+**** Organized Clam
+     =POST app_root/missions/:mission_id/clams=
+
+     Example Request
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
+
+     Successful response
+
+     #+BEGIN_SRC sh
+     to be announced
+     #+END_SRC
