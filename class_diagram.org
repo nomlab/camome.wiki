@@ -1,0 +1,6 @@
+#+TITLE: Camome class diagram
+#+AUTHOR: Hiroaki Kobayashi
+#+DATE: [2015-10-26]
+
+* class diagram
+  + [[file:DB/data/class_diagram_of_camome.pdf][PDF]]
