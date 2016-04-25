@@ -3,4 +3,7 @@
 #+DATE: [2016-04-26]
 
 * class diagram
-  + [[file:DB/data/class_diagram_of_camome.pdf][PDF]]
+  [[DB/data/class_diagram_of_camome_1.png]]
+  [[DB/data/class_diagram_of_camome_2.png]]
+  + [[file:DB/data/class_diagram_of_camome.pdf][pdf]]
+  + [[file:DB/data/class_diagram_of_camome.pptx][pptx]]
