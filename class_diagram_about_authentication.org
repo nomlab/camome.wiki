@@ -3,9 +3,10 @@
 #+DATE: [2016-12-20]
 
 * class diagram
-  [[DB/data/class_diagram_of_camome_1.png]]
+  [[DB/data/class_diagram_about_authentication.png]]
 
-  created by [PlantUML](http://plantuml.com/)
+  created by [[http://plantuml.com/][PlantUML]]
+
   source
   ```
   @startuml
