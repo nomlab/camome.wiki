@@ -1,0 +1,39 @@
+#+TITLE: Camome class diagram about authentication
+#+AUTHOR: Yuko Ikeda
+#+DATE: [2016-12-20]
+
+* class diagram
+  [[DB/data/class_diagram_of_camome_1.png]]
+
+  created by [PlantUML](http://plantuml.com/)
+  source
+  ```
+  @startuml
+  together {
+    class GoogleCalendarProvider
+    class YahooCalendarProvider
+    class CalendarProvider
+  }
+  together {
+    class MasterAuthInfo
+    class YahooCalendarAuthInfo
+    class GoogleCalendarAuthInfo
+  }
+  together {
+    class User
+    class Calendar
+    class CalendarProvider
+  }
+  MasterAuthInfo --|> AuthInfo
+  Calendar "many" -- "1" User
+  User "1" -- "1" MasterAuthInfo
+  CalendarProvider .. User
+  Calendar "many" -- "1" CalendarProvider
+  GoogleCalendarProvider --|> CalendarProvider
+  YahooCalendarProvider --|> CalendarProvider
+  GoogleCalendarProvider "1" *-- "1" GoogleCalendarAuthInfo
+  YahooCalendarProvider "1" *-- "1" YahooCalendarAuthInfo
+  YahooCalendarAuthInfo --|> AuthInfo
+  GoogleCalendarAuthInfo --|> AuthInfo
+  @enduml
+  ```
