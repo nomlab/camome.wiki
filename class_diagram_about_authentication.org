@@ -3,6 +3,11 @@
 #+DATE: [2016-12-20]
 
 * class diagram
+
+認証とカレンダ周りのクラス図を以下に示す．
+
+また，このクラスを用いた場合のカレンダの予定取得のフローは [[https://github.com/nomlab/camome/issues/39][camome/issues/39]]に示す．
+
   [[DB/data/class_diagram_about_authentication.png]]
 
   created by [[http://plantuml.com/][PlantUML]]
